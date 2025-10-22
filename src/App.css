@@ -1,0 +1,66 @@
+/* Anda bisa menggunakan styling dasar dari proyek Vite */
+#root {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Styling untuk form input */
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+.task-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex-grow: 1;
+}
+
+/* Styling untuk daftar tugas */
+.task-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+.task-list li {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.task-content {
+  display: flex;
+  flex-direction: column;
+}
+.task-text {
+  font-size: 1.1em;
+  font-weight: 500;
+}
+.task-text {
+  font-size: 1.1em;
+  font-weight: 500;
+  color: #333; /* <-- TAMBAHKAN BARIS INI */
+}
+.delete-btn {
+  background-color: #ff4d4d;
+}
+
+/* === INI BAGIAN PENTING UNTUK PENGINGAT === */
+.task-due-soon {
+  background-color: #fff3cd; /* Kuning Peringatan */
+  border-left: 5px solid #ffc107;
+}
+
+.task-overdue {
+  background-color: #f8d7da; /* Merah Bahaya */
+  border-left: 5px solid #dc3545;
+  text-decoration: line-through;
+}
